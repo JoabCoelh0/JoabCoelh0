@@ -1,15 +1,15 @@
 # Olá, eu sou o Joab Coelho 👋
 
 🎓 Estudante de **Engenharia de Software** na **Descomplica**  
-💻 Foco em **Desenvolvimento Web**, **React**, **SQL** e **Docker**
+💻 Foco em **Desenvolvimento Web**, **React** e **SQL** | 📚 Estudando **Docker** e **Terraform**
 
 ---
 
 ### 🚀 Sobre mim
 
-Sou estudante de Bacharelado em Engenharia de Software, com base sólida em **SQL** e foco na construção de aplicações web modernas utilizando **JavaScript**, **React** e **Node.js / Express**. Tenho experiência prática com padrões de **APIs REST**, containerização de ambientes com **Docker** e fundamentos de nuvem e infraestrutura (**AWS**, **Kubernetes** e **Terraform**).
+Sou estudante de Bacharelado em Engenharia de Software, com base sólida em **SQL** e foco na construção de aplicações web utilizando **JavaScript**, **React** e **Node.js / Express**, além de familiaridade com padrões de **APIs REST**.
 
-Busco minha oportunidade na área de desenvolvimento para aplicar meus conhecimentos na resolução de problemas reais, colaborar em equipe e evoluir continuamente na engenharia de software.
+Atualmente, estou aprofundando meus estudos em **Cloud e DevOps** — explorando conceitos e laboratórios práticos com **Docker**, **Terraform**, **Kubernetes** e **AWS**. Busco minha oportunidade na área de desenvolvimento para resolver problemas reais, colaborar em equipe e evoluir continuamente.
 
 ---
 
@@ -26,10 +26,14 @@ Busco minha oportunidade na área de desenvolvimento para aplicar meus conhecime
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-025E8C?style=for-the-badge&logo=postgresql&logoColor=white)
 
-**DevOps & Infraestrutura**  
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+**Controle de Versão**  
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+**Estudando Atualmente (DevOps & Cloud)**  
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
 
 ---
@@ -37,7 +41,7 @@ Busco minha oportunidade na área de desenvolvimento para aplicar meus conhecime
 ### 📌 Projetos em Destaque
 
 * **[Vitallis](https://github.com/joabcoelho01)** — Extensão de navegador desenvolvida de forma independente, projetada com foco em usabilidade, organização de interface e entrega de valor prático ao usuário.
-* **[Aplicações Web Full-Stack Containerizadas](https://github.com/joabcoelho01)** — Projetos integrando front-end em **React** com back-end em **Node.js / Express**, estruturados com **Docker** (multi-stage builds) para padronização de ambiente.
+* **[Aplicação Web Full-Stack (Laboratório de Estudos)](https://github.com/joabcoelho01)** — Projeto prático integrando front-end em **React** com back-end em **Node.js / Express**, utilizado como ambiente de estudo para aplicar conceitos iniciais de containerização com **Docker**.
 
 ---
 
