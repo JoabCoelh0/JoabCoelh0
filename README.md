@@ -45,16 +45,7 @@ Atualmente, estou aprofundando meus estudos em **Cloud e DevOps** — explorando
 
 ---
 
-### 📊 Estatísticas no GitHub
-
-<div align="left">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=joabcoelho01&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br" alt="Estatísticas do GitHub de Joab Coelho" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=joabcoelho01&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br" alt="Linguagens mais usadas por Joab Coelho" />
-</div>
-
----
-
 ### 📫 Onde me encontrar
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joabcoelho01/)
-[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://github.com/joabcoelho01)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://joabcoelh0.github.io/portfolio/)
